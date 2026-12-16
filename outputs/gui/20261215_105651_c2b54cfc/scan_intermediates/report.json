@@ -1,0 +1,82 @@
+{
+  "input": "C:\\CV Project\\samples\\synthetic_document.jpg",
+  "output": "C:\\CV Project\\outputs\\gui\\20261215_105651_c2b54cfc\\scan.png",
+  "original_size_wh": [
+    1400,
+    1000
+  ],
+  "processing_size_wh": [
+    1000,
+    714
+  ],
+  "scale_xy": [
+    1.4,
+    1.4005602240896358
+  ],
+  "coordinate_mapping": "(processed + 0.5) * scale_xy - 0.5",
+  "corners_original_tl_tr_br_bl": [
+    [
+      339.0,
+      92.63725490196077
+    ],
+    [
+      1032.0,
+      154.26190476190476
+    ],
+    [
+      1130.0,
+      872.7492997198879
+    ],
+    [
+      217.2,
+      916.1666666666666
+    ]
+  ],
+  "candidate_count": 3,
+  "selected_score": 0.8108262334944011,
+  "selected_area_fraction": 0.44225070028011204,
+  "selected_rectangularity": 0.8294835452929853,
+  "selected_angle_quality": 0.8595570182956085,
+  "selected_edge_support": 1.0,
+  "sobel_comparison": {
+    "component_mae": 1.7265332643182264e-14,
+    "component_rmse": 2.9609810473267844e-14,
+    "component_max_abs_error": 1.7053025658242404e-13
+  },
+  "homography": [
+    [
+      1.1137590541441933,
+      0.1647249637467906,
+      -392.8239874652185
+    ],
+    [
+      -0.11511528161082958,
+      1.2945289164139453,
+      -80.89752203053813
+    ],
+    [
+      -0.00019486252575607162,
+      0.00037339049943154975,
+      1.0
+    ]
+  ],
+  "output_size_wh": [
+    914,
+    832
+  ],
+  "gaussian": {
+    "size": 5,
+    "sigma": 1.4,
+    "border": "REFLECT_101"
+  },
+  "canny": {
+    "low": 50,
+    "high": 150,
+    "aperture": 3,
+    "L2gradient": true
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "opencv": "4.14.0"
+  }
+}
